@@ -1,0 +1,26 @@
+# Environments & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+*.cer
+
+# Sensitive dumps / captures
+*.dump
+*.mfd
+*.eml
+*.bin
+*.nfc
+*.pcap
+*.pcapng
+
+# Python / Node / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.DS_Store
+Thumbs.db
