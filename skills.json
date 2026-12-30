@@ -1,0 +1,618 @@
+{
+  "count": 100,
+  "categories": [
+    {
+      "id": "ui-foundations",
+      "name": "UI foundations",
+      "about": "Type, colour, spacing, depth, icons and tokens.",
+      "skills": [
+        {
+          "name": "fluid-type-scale",
+          "title": "Fluid type scale",
+          "description": "Build a type scale that grows smoothly from phone to desktop with CSS clamp(), including line height, letter spacing and line length per step. Use when headings look huge on phones, when font sizes are scattered through a project, or when someone asks for a type scale or responsive typography.",
+          "scripts": [
+            "scale.mjs"
+          ]
+        },
+        {
+          "name": "contrast-audit",
+          "title": "Contrast audit",
+          "description": "Check every text and background pair in an interface against WCAG 2.2 contrast ratios and repair the failures without changing the hue. Use when text looks faint, before a launch, after a palette change, or when someone asks whether colours are accessible.",
+          "scripts": [
+            "contrast.mjs"
+          ]
+        },
+        {
+          "name": "oklch-palette-builder",
+          "title": "OKLCH palette builder",
+          "description": "Turn one brand colour into a full set of ramps, neutrals and semantic colours using OKLCH, with contrast built in. Use when starting a colour system, when hand-picked shades look uneven, or when someone has a logo colour and needs a palette for a whole interface.",
+          "scripts": [
+            "palette.mjs"
+          ]
+        },
+        {
+          "name": "spacing-rhythm",
+          "title": "Spacing rhythm",
+          "description": "Replace scattered margins and paddings with one spacing scale and clear rules for what sits close and what sits apart. Use when a layout feels crowded, uneven or \"off\" but nobody can say why, or when cleaning up spacing in an existing project."
+        },
+        {
+          "name": "layout-grid-recipes",
+          "title": "Layout grid recipes",
+          "description": "Choose the right CSS layout for a page or component, from auto-fitting cards to full-bleed editorial pages, using grid, subgrid and container queries. Use when building a new layout, when a grid breaks at in-between widths, or when there are too many breakpoints."
+        },
+        {
+          "name": "surface-and-depth",
+          "title": "Surface and depth",
+          "description": "Decide when to use shadows, borders, blur and layers so an interface has believable depth without looking muddy. Use when cards blur into the page, when shadows look dirty, when adding glass effects, or when choosing elevation levels."
+        },
+        {
+          "name": "icon-set-consistency",
+          "title": "Icon set consistency",
+          "description": "Make every icon in a product look like it came from one hand, with matching stroke, size, alignment and accessible names. Use when icons were mixed from several libraries, when they look heavier or lighter than the text beside them, or when icon-only buttons need labels."
+        },
+        {
+          "name": "dark-theme-pass",
+          "title": "Dark theme pass",
+          "description": "Add or repair a dark theme so it is comfortable, readable and free of flashes, rather than an inverted light theme. Use when adding dark mode, when a dark theme looks harsh or muddy, or when the page flashes white on load."
+        },
+        {
+          "name": "design-token-extraction",
+          "title": "Design token extraction",
+          "description": "Pull colours, sizes, radii and shadows out of an existing codebase into a small set of named tokens, then migrate to them safely. Use when a project has dozens of near-identical values, before a redesign, or when several apps should share one look."
+        },
+        {
+          "name": "ui-state-matrix",
+          "title": "UI state matrix",
+          "description": "List and design every state a screen can be in, including empty, loading, partial, error, offline and too much data, before building it. Use when starting a new screen, when a design only shows the perfect case, or when users report blank or stuck screens."
+        }
+      ]
+    },
+    {
+      "id": "ui-components",
+      "name": "UI components",
+      "about": "Forms, search, tables, dialogs, menus and the states people forget.",
+      "skills": [
+        {
+          "name": "forgiving-forms",
+          "title": "Forgiving forms",
+          "description": "Design and build forms that accept what people naturally type, explain problems kindly and never lose their work. Use when building sign-up, checkout, booking or contact forms, or when a form has a high drop-off rate."
+        },
+        {
+          "name": "tolerant-search-box",
+          "title": "Tolerant search box",
+          "description": "Build a search box that finds things despite typos, other scripts, synonyms and half-remembered names, with fast keyboard-friendly suggestions. Use when adding search to a shop, catalogue or app, or when users search and get \"no results\" for things that exist."
+        },
+        {
+          "name": "data-table-that-works",
+          "title": "Data table that works",
+          "description": "Build tables people can actually read, compare and act on, including sorting, selection, long lists and phones. Use when showing records in an admin panel or report, when a table overflows on mobile, or when a table has become slow."
+        },
+        {
+          "name": "dialog-and-sheet",
+          "title": "Dialogs and bottom sheets",
+          "description": "Decide whether something should be a dialog at all, then build it with correct focus, scrolling, closing and back-button behaviour on desktop and phones. Use when adding a modal, drawer, bottom sheet or confirmation, or when one traps users or scrolls badly."
+        },
+        {
+          "name": "small-screen-navigation",
+          "title": "Small-screen navigation",
+          "description": "Plan and build navigation for phones, choosing between a bottom bar, menu sheet or tabs, with reachable targets and a clear sense of place. Use when a site's mobile menu hides everything, when an app has too many sections, or when designing mobile first."
+        },
+        {
+          "name": "toast-and-undo",
+          "title": "Toasts and undo",
+          "description": "Replace confirmation pop-ups with instant actions and a reliable undo, and write short messages people have time to read. Use when an app asks \"are you sure?\" too often, when toasts vanish too fast, or when deletes need a safety net."
+        },
+        {
+          "name": "date-range-picker-ux",
+          "title": "Date range picker",
+          "description": "Design a date or date-range picker for bookings and reports that is quick on phones, safe across time zones and usable by keyboard. Use when building hotel, flight, appointment or report date selection, or when users pick the wrong dates."
+        },
+        {
+          "name": "photo-viewer-zoom",
+          "title": "Photo viewer with zoom",
+          "description": "Build a gallery viewer that opens from the thumbnail, supports pinch, pan and swipe, and closes naturally on phones and desktop. Use when a product, travel or portfolio page needs large photos, or when an existing lightbox feels clumsy."
+        },
+        {
+          "name": "command-palette-build",
+          "title": "Command palette",
+          "description": "Add a Ctrl+K command palette with good ranking, sensible defaults and full keyboard and screen reader support. Use when an app has many pages or actions, when power users ask for shortcuts, or when improving an existing palette."
+        },
+        {
+          "name": "filter-and-sort-panel",
+          "title": "Filter and sort panel",
+          "description": "Design filters for a catalogue or list so people narrow down quickly, never hit zero results by surprise, and can share the filtered view. Use when building shop, hotel, job or directory listings, or when filters are ignored or confusing."
+        }
+      ]
+    },
+    {
+      "id": "pages",
+      "name": "Pages and flows",
+      "about": "Landing, product, pricing, checkout, dashboard and case study pages.",
+      "skills": [
+        {
+          "name": "landing-page-story",
+          "title": "Landing page story",
+          "description": "Plan the order and content of a landing page as one argument that answers a visitor's doubts in turn, before any visual design. Use when writing or restructuring a landing page, when a page has many sections but converts poorly, or when a brief is only \"make it modern\"."
+        },
+        {
+          "name": "hero-five-second-test",
+          "title": "Hero five-second test",
+          "description": "Design and check the first screen of a website so a stranger understands what it is and what to do within five seconds. Use when creating a hero section, when bounce rate is high, or when the first screen is beautiful but unclear."
+        },
+        {
+          "name": "pricing-page-clarity",
+          "title": "Pricing page clarity",
+          "description": "Structure a pricing page so people can pick a plan with confidence, including comparison, billing terms and honest limits. Use when designing or fixing pricing, plan comparison or upgrade screens, or when support keeps getting the same price questions."
+        },
+        {
+          "name": "product-page-details",
+          "title": "Product page details",
+          "description": "Design an online shop's product page that answers buying questions in the right order, with correct variants, stock, delivery and reviews. Use when building or improving e-commerce product pages, or when people view products but do not add them to the bag."
+        },
+        {
+          "name": "checkout-bangladesh",
+          "title": "Checkout for Bangladesh",
+          "description": "Design an online checkout that suits how people in Bangladesh order and pay, with cash on delivery, bKash, Nagad, phone-first identity and local addresses. Use when building or reviewing checkout, delivery or payment screens for Bangladeshi customers."
+        },
+        {
+          "name": "dashboard-one-question",
+          "title": "One-question dashboard",
+          "description": "Design a dashboard around the decision it supports, with few numbers, honest comparisons and clear next steps. Use when creating or simplifying an analytics or admin dashboard, or when a dashboard is full of charts nobody uses."
+        },
+        {
+          "name": "case-study-page",
+          "title": "Case study page",
+          "description": "Write and lay out a portfolio case study that shows judgement and real results rather than a gallery of mockups. Use when adding a project to a portfolio, preparing for a job or client pitch, or when project pages all look and read the same."
+        },
+        {
+          "name": "sign-in-screens",
+          "title": "Sign-in screens",
+          "description": "Design and build sign-in, sign-up, code and recovery screens that are quick for real users and safe against abuse. Use when creating or fixing authentication screens, when people get locked out, or when choosing between passwords, codes, links and passkeys."
+        },
+        {
+          "name": "settings-page-structure",
+          "title": "Settings page structure",
+          "description": "Organise settings so people find the one they need, understand what it does and trust that it was saved. Use when a settings page has become a long mixed list, when adding preferences to an app, or when support explains the same setting repeatedly."
+        },
+        {
+          "name": "dead-end-pages",
+          "title": "Dead-end pages",
+          "description": "Turn 404, 500, offline, expired-link and no-access pages into useful next steps with correct status codes. Use when building error pages, when a site shows the server's default error, or when old links lead nowhere after a redesign."
+        }
+      ]
+    },
+    {
+      "id": "motion-3d",
+      "name": "Motion and 3D",
+      "about": "Scroll scenes, springs, Three.js, light, shaders and frame time.",
+      "skills": [
+        {
+          "name": "scroll-story-scenes",
+          "title": "Scroll story scenes",
+          "description": "Plan and build scroll-driven sections that tell a story without hijacking the page, using pinning, progress and simple fallbacks. Use when a landing page needs a scroll animation, when a scroll effect feels heavy or confusing, or when combining Lenis and GSAP ScrollTrigger."
+        },
+        {
+          "name": "card-to-page-zoom",
+          "title": "Card to page zoom",
+          "description": "Make a card grow into its detail page and shrink back again, using View Transitions or a manual FLIP technique, with correct Back behaviour. Use when moving from a grid to a detail page feels abrupt, or when building shared-element transitions."
+        },
+        {
+          "name": "spring-motion-tuning",
+          "title": "Spring motion tuning",
+          "description": "Choose spring stiffness, damping and mass from the feel you want, predict how long a spring takes, and convert it to a CSS linear() easing. Use when animations feel floaty, bouncy or slow, or when moving spring motion from JavaScript into CSS.",
+          "scripts": [
+            "spring.mjs"
+          ]
+        },
+        {
+          "name": "reduced-motion-pass",
+          "title": "Reduced motion pass",
+          "description": "Give people who get dizzy or distracted a calm version of an animated interface that loses no information. Use when a site has parallax, zooms, autoplay or page transitions, when testing accessibility, or when someone says a page makes them feel sick."
+        },
+        {
+          "name": "three-scene-starter",
+          "title": "Three.js scene starter",
+          "description": "Set up a Three.js scene for the web that is sharp, correctly coloured, sized to its container, paused when unseen and cleaned up fully. Use when starting a 3D section, when a scene looks washed out or blurry, or when memory grows after navigating away."
+        },
+        {
+          "name": "glb-budget",
+          "title": "GLB budget",
+          "description": "Inspect a GLB model for triangles, materials, texture sizes and compression, compare it with a budget for the web, and shrink it in the right order. Use when a 3D model loads slowly, crashes phones or needs preparing for a website or game.",
+          "scripts": [
+            "glb.mjs"
+          ]
+        },
+        {
+          "name": "three-lighting-recipes",
+          "title": "Three.js lighting recipes",
+          "description": "Light a Three.js scene for products, glass, characters or outdoor places with environment maps, key lights and grounded shadows. Use when 3D looks flat, plastic, too dark or like it is floating."
+        },
+        {
+          "name": "shader-background-safe",
+          "title": "Safe shader background",
+          "description": "Create an animated shader background such as aurora, mesh gradient or grain that stays readable, light on battery and safe on weak devices. Use when a hero or section needs a living background, or when an existing one makes laptops hot."
+        },
+        {
+          "name": "webgl-fallback-plan",
+          "title": "WebGL fallback plan",
+          "description": "Make 3D sections survive missing WebGL, lost contexts, weak phones, slow networks and JavaScript errors without blank areas. Use when shipping Three.js or shaders to the public, or when some users report an empty hero."
+        },
+        {
+          "name": "frame-budget-hunt",
+          "title": "Frame budget hunt",
+          "description": "Find out why an animation, scroll or game stutters by measuring frames, separating CPU from GPU cost and fixing the largest cause first. Use when something is janky, when a page gets hot, or when performance differs between devices."
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "Front-end engineering",
+      "about": "Next.js, routes, state, storage, images, fonts and bundle size.",
+      "skills": [
+        {
+          "name": "next-static-pages-export",
+          "title": "Next.js export to a subfolder",
+          "description": "Publish a Next.js App Router site as plain files under a subfolder such as GitHub Pages, and fix the images, fonts, links and routes that break there. Use when deploying Next.js to GitHub Pages or any static host, or when a site works locally but loses pictures and styles once published.",
+          "scripts": [
+            "root-paths.mjs"
+          ]
+        },
+        {
+          "name": "bilingual-routes",
+          "title": "Bilingual routes",
+          "description": "Add a second language to a website with clean addresses, complete translations, correct hreflang and a switch that stays on the same page. Use when making a site available in two or more languages, or when a language toggle loses the visitor's place."
+        },
+        {
+          "name": "server-client-split",
+          "title": "Server and client split",
+          "description": "Decide which React components run on the server and which in the browser, keep the client bundle small and avoid passing the wrong things across. Use when working with the Next.js App Router or other React Server Components, when \"use client\" is spreading, or when a bundle is too large."
+        },
+        {
+          "name": "url-holds-the-state",
+          "title": "URL holds the state",
+          "description": "Keep filters, tabs, search, selected items and open dialogs in the address so reload, Back, sharing and bookmarks work. Use when a list forgets its filters, when Back leaves the app unexpectedly, or when deciding where a piece of state belongs."
+        },
+        {
+          "name": "optimistic-update-flow",
+          "title": "Optimistic update flow",
+          "description": "Make actions feel instant by updating the screen before the server answers, with safe rollback, ordering and retries. Use when likes, edits, drag and drop or chat feel slow, or when optimistic updates flicker or show wrong data."
+        },
+        {
+          "name": "browser-storage-safe",
+          "title": "Safe browser storage",
+          "description": "Store drafts, carts, settings and offline data in the browser without crashes, corrupted data, broken updates or leaked secrets. Use when working with localStorage or IndexedDB, when a site crashes only for returning visitors, or when planning offline support."
+        },
+        {
+          "name": "image-weight-budget",
+          "title": "Image weight budget",
+          "description": "Find oversized images in a website, set a weight limit per use, and serve the right size and format without layout jumps. Use when a page is slow, when a site has many photos, or before launching anything image-heavy.",
+          "scripts": [
+            "weigh.mjs"
+          ]
+        },
+        {
+          "name": "font-loading-no-jump",
+          "title": "Font loading without jumps",
+          "description": "Load web fonts fast, avoid invisible text and layout shift, and handle scripts such as Bangla properly. Use when text flashes or moves while loading, when fonts weigh too much, or when setting up typography for a new site."
+        },
+        {
+          "name": "bundle-diet",
+          "title": "Bundle diet",
+          "description": "Reduce JavaScript sent to the browser by finding what is large, removing or replacing it and loading the rest later, with a limit that keeps it small. Use when first load is slow, when a bundle has grown quietly, or before adding a big dependency."
+        },
+        {
+          "name": "hydration-mismatch-hunt",
+          "title": "Hydration mismatch hunt",
+          "description": "Track down React hydration errors where server and browser render different HTML, and fix the cause instead of silencing the warning. Use when the console shows \"hydration failed\", \"text content does not match\", or when content flickers right after load."
+        }
+      ]
+    },
+    {
+      "id": "quality",
+      "name": "Testing and quality",
+      "about": "Finding bugs, browser tests, keyboard, screen readers and real phones.",
+      "skills": [
+        {
+          "name": "bug-repro-first",
+          "title": "Reproduce the bug first",
+          "description": "Turn a vague bug report into a reliable reproduction, find the real cause by narrowing down, and fix it with a test that would have caught it. Use when debugging anything unclear, when a fix did not hold, or when a bug \"only happens sometimes\"."
+        },
+        {
+          "name": "smoke-suite-playwright",
+          "title": "Playwright smoke suite",
+          "description": "Create a small, fast set of browser tests that protects the few journeys a product cannot live without. Use when a project has no end-to-end tests, when releases break basic things, or when an existing suite is slow and ignored."
+        },
+        {
+          "name": "visual-diff-check",
+          "title": "Visual diff check",
+          "description": "Catch unintended visual changes by comparing screenshots before and after, with stable captures and sensible thresholds. Use before and after a refactor, CSS cleanup, dependency upgrade or redesign, or when small visual breakages slip into releases."
+        },
+        {
+          "name": "keyboard-only-pass",
+          "title": "Keyboard-only pass",
+          "description": "Test and repair an interface so everything works without a mouse, with visible focus, logical order and correct key behaviour. Use before launch, after adding custom widgets, or when someone reports they cannot reach or see where they are."
+        },
+        {
+          "name": "screen-reader-pass",
+          "title": "Screen reader pass",
+          "description": "Check a website with a real screen reader and correct names, roles, structure and announcements. Use before launch, when building custom components, or when an automated accessibility scan is green but you want to know if it is really usable."
+        },
+        {
+          "name": "real-phone-pass",
+          "title": "Real phone pass",
+          "description": "Test a website on actual phones for touch, keyboard, safe areas, address bar, heat and memory problems that desktop emulation hides. Use before launch, when mobile conversion is low, or when users report problems you cannot see in DevTools."
+        },
+        {
+          "name": "slow-network-pass",
+          "title": "Slow network pass",
+          "description": "Check how a site behaves on slow, unstable or lost connections and make it stay useful. Use when customers are on mobile data, when pages hang on spinners, or before launching in regions with patchy coverage."
+        },
+        {
+          "name": "flaky-test-triage",
+          "title": "Flaky test triage",
+          "description": "Find out why tests pass and fail without code changes, fix the cause by type, and stop flakiness from returning. Use when CI is red at random, when people re-run jobs out of habit, or when a test only fails on the build server."
+        },
+        {
+          "name": "error-message-writing",
+          "title": "Error message writing",
+          "description": "Write error messages that say what happened, why and what to do next, for users, API clients and logs. Use when creating or reviewing error texts, when support gets screenshots of cryptic messages, or when designing API errors."
+        },
+        {
+          "name": "launch-day-checklist",
+          "title": "Launch day checklist",
+          "description": "Run a final check of content, function, search, privacy, speed, monitoring and rollback before a website or app goes public. Use before a launch or major release, or when taking over a project shortly before its deadline."
+        }
+      ]
+    },
+    {
+      "id": "backend-security",
+      "name": "Back end and security",
+      "about": "APIs, Postgres, sessions, webhooks, payments, secrets and backups.",
+      "skills": [
+        {
+          "name": "api-contract-first",
+          "title": "API contract first",
+          "description": "Agree on the shape of an HTTP API before building it, covering resources, errors, paging, versions and idempotency, so front end and back end can work in parallel. Use when designing new endpoints, reviewing an API, or when clients keep breaking after server changes."
+        },
+        {
+          "name": "postgres-schema-review",
+          "title": "Postgres schema review",
+          "description": "Review a PostgreSQL schema for wrong types, missing constraints, weak indexes and designs that will hurt later. Use when designing tables, before a first release, or when queries are slow and data has become inconsistent."
+        },
+        {
+          "name": "zero-downtime-migration",
+          "title": "Zero-downtime migration",
+          "description": "Change a live database schema in small safe steps without locking tables or breaking the running version of the app. Use when renaming or removing columns, adding constraints or indexes to large tables, or splitting tables in production."
+        },
+        {
+          "name": "row-level-security-check",
+          "title": "Row level security check",
+          "description": "Verify that database row level security really stops users from reading or changing other people's data, with tests per role and table. Use before launching a Supabase or multi-tenant Postgres app, or after adding tables or policies."
+        },
+        {
+          "name": "session-and-cookie-hardening",
+          "title": "Session and cookie hardening",
+          "description": "Review and fix how a web app keeps people signed in, covering cookie flags, token storage, expiry, logout and cross-site request forgery. Use when building authentication, preparing a security review, or when sessions never expire or cannot be revoked."
+        },
+        {
+          "name": "rate-limit-design",
+          "title": "Rate limit design",
+          "description": "Choose limits, keys and algorithms that stop abuse and runaway clients without locking out real users. Use when protecting sign-in, SMS codes, search, uploads or paid APIs, or after a cost spike or bot attack."
+        },
+        {
+          "name": "webhook-receiver-safe",
+          "title": "Safe webhook receiver",
+          "description": "Receive webhooks from payment, courier or messaging providers without losing, duplicating or trusting forged events. Use when integrating Stripe, SSLCommerz, bKash, GitHub, WhatsApp or similar callbacks, or when events are processed twice or go missing."
+        },
+        {
+          "name": "payment-state-machine",
+          "title": "Payment state machine",
+          "description": "Model orders and payments as explicit states with allowed transitions so money is never lost, taken twice or marked paid wrongly. Use when integrating any payment gateway, wallet or cash on delivery, or when orders end up in impossible states."
+        },
+        {
+          "name": "secret-sweep",
+          "title": "Secret sweep",
+          "description": "Find API keys, passwords, private keys and personal data in a project before it is shared or published, and deal properly with anything already leaked. Use before pushing to a public repository, handing over code, or when a key may have been exposed.",
+          "scripts": [
+            "sweep.py"
+          ]
+        },
+        {
+          "name": "backup-restore-drill",
+          "title": "Backup and restore drill",
+          "description": "Set up backups for a small product and prove they work by restoring them on a schedule. Use when a project has a database or uploads that matter, when nobody has tested the backup, or before risky changes."
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "name": "Games",
+      "about": "Rules, bots, multiplayer, physics, touch controls and fair chance.",
+      "skills": [
+        {
+          "name": "turn-based-rules-engine",
+          "title": "Turn-based rules engine",
+          "description": "Build the rules of a board or card game as a small pure module that can be tested, replayed, played by bots and shared between browser and server. Use when starting a card, board or dice game, or when game logic is tangled with animation."
+        },
+        {
+          "name": "turn-clock-and-rejoin",
+          "title": "Turn clock and rejoin",
+          "description": "Keep online turn-based games moving when players hesitate, lose connection or leave, using fair clocks, reconnection and bot substitutes. Use when adding online play to a card or board game, or when matches freeze because someone vanished."
+        },
+        {
+          "name": "peer-room-multiplayer",
+          "title": "Peer room multiplayer",
+          "description": "Add online rooms to a browser game with a share code, using WebRTC peer connections with one player as host and no game server. Use when a small multiplayer game should run on static hosting, or when choosing between peer-to-peer and a server."
+        },
+        {
+          "name": "bot-difficulty-levels",
+          "title": "Bot difficulty levels",
+          "description": "Create computer opponents that feel beatable at the easy level and clever at the hard one, without cheating. Use when adding bots to a card, board, sports or strategy game, or when players say the computer is too stupid or unfair."
+        },
+        {
+          "name": "game-feel-pass",
+          "title": "Game feel pass",
+          "description": "Make hits, jumps, card plays and wins feel satisfying through timing, sound, movement and restraint. Use when a game works but feels flat, when actions lack weight, or when polishing before release."
+        },
+        {
+          "name": "physics-tuning-rapier",
+          "title": "Rapier physics tuning",
+          "description": "Set up and tune a Rapier or similar rigid-body physics game so objects feel right, do not tunnel or jitter, and behave the same on every device. Use when building flick, pool, carrom, bowling or stacking games in the browser."
+        },
+        {
+          "name": "touch-game-controls",
+          "title": "Touch game controls",
+          "description": "Design controls for browser and mobile games that feel precise under a thumb, including drag-to-aim, virtual sticks and multi-touch. Use when porting a keyboard game to phones, or when players say the controls are slippery or cover the screen."
+        },
+        {
+          "name": "fair-dice-and-shuffle",
+          "title": "Fair dice and shuffle",
+          "description": "Implement random dice, shuffles and draws that are truly fair, can be repeated from a seed and proven to players. Use when building card, dice or loot mechanics, when players accuse a game of cheating, or when testing randomness.",
+          "scripts": [
+            "fairness.mjs"
+          ]
+        },
+        {
+          "name": "web-game-to-android",
+          "title": "Web game to Android",
+          "description": "Package a browser game as an Android app that starts fast, works offline, handles the back button and passes store review. Use when turning an HTML5 or Three.js game into an APK or AAB with Capacitor, a Trusted Web Activity or a WebView."
+        },
+        {
+          "name": "first-minute-tutorial",
+          "title": "First-minute tutorial",
+          "description": "Teach a game through play in the first sixty seconds instead of with text screens, and check where new players give up. Use when new players leave quickly, when a game needs a long rules page, or when designing onboarding for a game."
+        }
+      ]
+    },
+    {
+      "id": "content-seo",
+      "name": "Writing and search",
+      "about": "Bangla copy, Banglish search, titles, sitemaps and product texts.",
+      "skills": [
+        {
+          "name": "bangla-interface-writing",
+          "title": "Bangla interface writing",
+          "description": "Write and typeset Bangla for apps and websites so it sounds natural, fits the layout and renders correctly. Use when translating an interface into Bangla, reviewing Bangla copy, or when Bangla text looks broken, too small or too formal."
+        },
+        {
+          "name": "banglish-search-index",
+          "title": "Banglish search index",
+          "description": "Make search understand Bangla typed in Latin letters, such as \"jor\", \"jhor\" or \"joor\" for জ্বর, by building phonetic keys. Use when Bangladeshi users search a shop, map or catalogue in mixed scripts, or when Banglish queries return nothing.",
+          "scripts": [
+            "banglish.mjs",
+            "key.mjs"
+          ]
+        },
+        {
+          "name": "plain-language-rewrite",
+          "title": "Plain language rewrite",
+          "description": "Rewrite complicated text so ordinary readers understand it on the first reading, without losing accuracy. Use for terms, health information, government or bank text, help pages, or any draft that is long, vague or full of jargon."
+        },
+        {
+          "name": "title-and-meta-check",
+          "title": "Title and description check",
+          "description": "Check and write page titles, descriptions and share previews across a whole site, finding missing, duplicate, cut-off or misleading ones. Use before launch, when search results show the wrong text, or when shared links look bad in chat apps.",
+          "scripts": [
+            "meta.mjs"
+          ]
+        },
+        {
+          "name": "structured-data-from-facts",
+          "title": "Structured data from facts",
+          "description": "Add schema.org JSON-LD that describes only what is visible and true on a page, choose the right types and validate it. Use when adding rich results to product, article, business, event or breadcrumb pages, or when Search Console reports structured data problems."
+        },
+        {
+          "name": "sitemap-health",
+          "title": "Sitemap health",
+          "description": "Check that a sitemap lists exactly the pages that should be found, with working addresses, correct canonicals and honest dates. Use when pages are not indexed, after a migration, or before submitting a sitemap to a search engine.",
+          "scripts": [
+            "sitemap.mjs"
+          ]
+        },
+        {
+          "name": "honest-product-copy",
+          "title": "Honest product copy",
+          "description": "Write product descriptions that help people decide, using concrete facts and admitting limits, without hype or invented claims. Use when writing or improving shop listings, app store texts or service pages."
+        },
+        {
+          "name": "release-to-social-post",
+          "title": "Release to social posts",
+          "description": "Turn a project release or finished piece of work into short posts for LinkedIn, Facebook, X or a community, each fitted to its place and honest about what was done. Use when announcing a launch, portfolio piece, game or open-source project."
+        },
+        {
+          "name": "readme-that-works",
+          "title": "README that works",
+          "description": "Write a README that lets a stranger understand, run and trust a project within a few minutes. Use when publishing a repository, handing over code, or when people keep asking how to start a project."
+        },
+        {
+          "name": "changelog-for-people",
+          "title": "Changelog for people",
+          "description": "Write release notes that tell users what changed for them, what they need to do and what was fixed, instead of listing commits. Use when preparing a release, a version update or an app store \"what's new\" text."
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "name": "Working and delivery",
+      "about": "Reading code, small changes, reviews, upgrades, estimates and handover.",
+      "skills": [
+        {
+          "name": "first-hour-in-a-codebase",
+          "title": "First hour in a codebase",
+          "description": "Understand an unfamiliar repository quickly by running it, following one request through it and writing a short map. Use when joining a project, taking over code, or before making a first change in a repository you do not know."
+        },
+        {
+          "name": "small-diff-plan",
+          "title": "Small diff plan",
+          "description": "Split a large change into a series of small, safe, reviewable steps that can each be released. Use when a feature or refactor touches many files, when pull requests wait for days, or when long-lived branches cause conflicts."
+        },
+        {
+          "name": "commit-story",
+          "title": "Commit story",
+          "description": "Shape commits and messages so that others can review them, find causes and undo single changes. Use before opening a pull request, when history consists of \"fix\" and \"wip\", or when setting commit rules for a team."
+        },
+        {
+          "name": "review-what-matters",
+          "title": "Review what matters",
+          "description": "Review code changes in order of damage, find real bugs instead of style points and give comments people can act on. Use when reviewing a pull request, checking AI-written code, or when reviews are slow, picky or miss bugs."
+        },
+        {
+          "name": "dependency-upgrade-path",
+          "title": "Dependency upgrade path",
+          "description": "Upgrade frameworks and libraries step by step with a plan, a safety net and a way back, including major versions. Use when packages are outdated, a security notice arrives, or a big framework migration is due."
+        },
+        {
+          "name": "incident-notes",
+          "title": "Incident notes",
+          "description": "Handle an outage calmly with clear roles and messages, then write a review that prevents a repeat without blaming anyone. Use while something is broken in production, or afterwards when writing a post-mortem."
+        },
+        {
+          "name": "honest-estimates",
+          "title": "Honest estimates",
+          "description": "Estimate software work as a range with stated assumptions and risks, and communicate changes early. Use when a client or manager asks \"how long will it take\", when preparing a quote, or when deadlines are missed again and again."
+        },
+        {
+          "name": "client-handover-pack",
+          "title": "Client handover pack",
+          "description": "Hand over a finished website or app so the client can run it without you, including access, documentation, training and open points. Use at the end of a freelance or agency project, or when leaving a project."
+        },
+        {
+          "name": "agent-skill-writer",
+          "title": "Agent skill writer",
+          "description": "Write a SKILL.md that an AI agent picks at the right moment and follows well, with a sharp description, checkable steps and tested scripts. Use when creating or improving an agent skill, or when a skill never triggers or gives vague results.",
+          "scripts": [
+            "check.py"
+          ]
+        },
+        {
+          "name": "licence-and-credits-check",
+          "title": "Licence and credits check",
+          "description": "Check code, fonts, photos, icons, 3D models and data in a project for licences and required credits before publishing or selling it. Use before making a repository public, launching a site with stock media, or shipping an app with open-source parts.",
+          "scripts": [
+            "licences.mjs"
+          ]
+        }
+      ]
+    }
+  ]
+}

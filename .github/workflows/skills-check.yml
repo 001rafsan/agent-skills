@@ -1,0 +1,31 @@
+name: Skills Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  form-and-scripts:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - { node: 18, python: "3.9" }
+          - { node: 24, python: "3.13" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Form of every skill
+        run: python skills/agent-skill-writer/scripts/check.py skills
+      - name: Scripts against known answers
+        run: node --test tests/scripts.test.mjs
