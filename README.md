@@ -1,12 +1,20 @@
-# Agent Skills by Rafsan
+# 100 skills, now in one place
 
-**100 skills for AI coding agents, UI first.** Each one is a short, practical guide in the open `SKILL.md` format: when to use it, what to decide, which numbers to aim for, and how to check the result. Written by [@001rafsan](https://github.com/001rafsan), free under the MIT licence.
+**All my skills for AI coding agents, in one repository, UI first.** Each one is a short, practical guide in the open `SKILL.md` format: when to use it, what to decide, which numbers to aim for, and how to check the result. Written by [@001rafsan](https://github.com/001rafsan), free under the MIT licence.
 
 14 of them bring a small script that measures instead of guessing (marked ⚙). The scripts install nothing: Node 18 or Python 3.9 is enough. They are tested on every push.
 
+**[Search all 100 on my website →](https://001rafsan.github.io/rafsan01/#/skills)** Type a keyword such as `contrast`, `payment` or `বাংলা`.
+
 ## Install
 
-Pick from the list:
+All 100 at once:
+
+```bash
+npx skills add 001rafsan/agent-skills --skill "*"
+```
+
+Or pick from the list:
 
 ```bash
 npx skills add 001rafsan/agent-skills
